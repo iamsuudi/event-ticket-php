@@ -1,0 +1,164 @@
+:root {
+  --ink: #0f172a;
+  --sky: #0ea5e9;
+  --amber: #f59e0b;
+  --sand: #e2e8f0;
+  --card: #ffffff;
+  --muted: #475569;
+}
+
+/* ---------- Base ---------- */
+* {
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0f4ff 0%, #fffaf0 60%);
+  color: var(--ink);
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* ---------- Buttons ---------- */
+.cta-btn {
+  padding: 12px 22px;
+  border-radius: 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.btn-admin {
+  background: var(--ink);
+  color: #fff;
+}
+
+.btn-admin:hover {
+  background: #020617;
+  transform: translateY(-1px);
+}
+
+.btn-customer {
+  background: var(--amber);
+  color: #0f172a;
+}
+
+.btn-customer:hover {
+  background: #d97706;
+  transform: translateY(-1px);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(14,165,233,0.18), transparent 35%),
+    radial-gradient(circle at 80% 0%, rgba(245,158,11,0.18), transparent 35%),
+    linear-gradient(135deg, #f8fbff, #fff7ec);
+  border-radius: 32px;
+  padding: 64px;
+  box-shadow: 0 40px 100px rgba(15, 23, 42, 0.12);
+}
+
+.hero h1 {
+  letter-spacing: -0.8px;
+}
+
+.badge-soft {
+  background: rgba(14,165,233,0.15);
+  color: var(--sky);
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+/* ---------- Feature Cards ---------- */
+.feature-card {
+  border: none;
+  border-radius: 22px;
+  background: var(--card);
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 40px 90px rgba(15, 23, 42, 0.14);
+}
+
+.feature-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(14,165,233,0.15);
+  color: var(--sky);
+  font-size: 1.3rem;
+}
+
+/* ---------- Events ---------- */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.event-card {
+  border-radius: 18px;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid var(--sand);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.14);
+}
+
+.event-card h3 {
+  font-weight: 600;
+}
+
+.event-date {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--sky);
+}
+
+/* ---------- Steps ---------- */
+.steps {
+  border-left: 4px solid var(--sand);
+  padding-left: 18px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+}
+
+.login-wrapper {
+  max-width: 520px;
+}
+
+.form-control {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--sand);
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 3px rgba(14,165,233,0.15);
+  border-color: var(--sky);
+}
